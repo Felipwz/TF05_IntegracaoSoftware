@@ -1,0 +1,2 @@
+# Cron jobs
+*/4 * 10-31 * 1-5 /home/felipwz/.nvm/versions/node/v24.13.0/bin/node /home/felipwz/TFs/TF05_IntegracaoSoftware/command.js sync
