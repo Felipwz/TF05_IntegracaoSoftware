@@ -1,0 +1,16 @@
+{
+  "name": "tf05-integracao-software",
+  "version": "1.0.0",
+  "description": "Projeto de integração com webhook e cron job",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
